@@ -122,8 +122,9 @@ ggplot(ncbirths_white, aes(x = weight)) +
   )
 ```
 
-![](lab-12_files/figure-gfm/unnamed-chunk-4-1.png)<!-- --> Are
-observations in the sample independent of each other? Yes
+![](lab-12_files/figure-gfm/unnamed-chunk-4-1.png)<!-- -->
+
+Are observations in the sample independent of each other? Yes
 
 Is the sample size reasonably large? Yes, 714 observations
 
@@ -193,9 +194,10 @@ ggplot(ncbirths, aes(x = habit, y = weight, fill = habit)) +
   theme(legend.position = "none")
 ```
 
-![](lab-12_files/figure-gfm/unnamed-chunk-6-1.png)<!-- --> Shape: Both
-groups show a slight left skew with low outliers visible below the
-whiskers.
+![](lab-12_files/figure-gfm/unnamed-chunk-6-1.png)<!-- -->
+
+Shape: Both groups show a slight left skew with low outliers visible
+below the whiskers.
 
 Center: Non-smokers have a visibly higher median birth weight than
 smokers. Spread: The IQR is similar between the two groups, though
@@ -393,6 +395,8 @@ visualize(boot_prop) +
   )
 ```
 
-![](lab-12_files/figure-gfm/unnamed-chunk-13-1.png)<!-- --> We are 95%
-confident that the true difference in the proportion of low birth weight
-babies between mature and younger mothers is between -0.033 and 0.093.
+![](lab-12_files/figure-gfm/unnamed-chunk-13-1.png)<!-- -->
+
+We are 95% confident that the true difference in the proportion of low
+birth weight babies between mature and younger mothers is between -0.033
+and 0.093.

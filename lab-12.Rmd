@@ -90,6 +90,7 @@ ggplot(ncbirths_white, aes(x = weight)) +
   )
 
 ```
+
 Are observations in the sample independent of each other? Yes
 
 Is the sample size reasonably large?
@@ -146,6 +147,7 @@ ggplot(ncbirths, aes(x = habit, y = weight, fill = habit)) +
   ) +
   theme(legend.position = "none")
 ```
+
 Shape: Both groups show a slight left skew with low outliers visible below the whiskers.
 
 Center: Non-smokers have a visibly higher median birth weight than smokers.
@@ -276,5 +278,6 @@ visualize(boot_prop) +
     y = "Count"
   )
 ```
+
 We are 95% confident that the true difference in the proportion of low birth weight babies between mature and younger mothers is between -0.033 and 0.093. 
 
